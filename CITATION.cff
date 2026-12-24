@@ -1,0 +1,50 @@
+cff-version: 1.2.0
+message: "Please cite the technical report when referring to these experiments."
+type: software
+title: "SenSa visual control experiments on PreplayWM-OOD"
+authors:
+  - family-names: Djigo
+    given-names: Gary
+date-released: "2026-12-23"
+repository-code: "https://github.com/sensa-jepa/sensa-invisible-wall"
+url: "https://github.com/sensa-jepa/sensa-invisible-wall"
+abstract: >-
+  SenSa completed 50 cube transfers without touching the invisible wall in the PreplayWM benchmark.
+  The report describes the obstacle geometry, action budgets and independent simulator replay.
+  The appendix covers twelve development panels including this wall study and separates the higher-mass control.
+keywords:
+  - SenSa
+  - PreplayWM
+  - PreplayWM-OOD
+  - visual control
+  - robotic manipulation
+  - obstacle avoidance
+  - OGBench Cube
+preferred-citation:
+  type: report
+  title: "Visual Control Around an Invisible Wall with SenSa on PreplayWM"
+  authors:
+    - family-names: Djigo
+      given-names: Gary
+  year: 2026
+  month: 12
+  date-published: "2026-12-23"
+  pages: 4
+  url: "https://github.com/sensa-jepa/sensa-invisible-wall/blob/main/SenSa-Invisible-Wall.pdf"
+references:
+  - type: article
+    title: "Don't Shoot from One End: A Preplay Planner for Frozen JEPA World Models"
+    authors:
+      - family-names: Jin
+        given-names: Zihan
+      - family-names: Li
+        given-names: Shawn
+      - family-names: Qin
+        given-names: Yuehan
+      - family-names: Cao
+        given-names: Defu
+      - family-names: Zhao
+        given-names: Yue
+    year: 2026
+    journal: arXiv
+    url: "https://arxiv.org/abs/2612.21260"

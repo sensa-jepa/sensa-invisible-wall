@@ -1,0 +1,17 @@
+{
+  "controller_commitment": "7c8366db41b74ffbd70834bf9f1668172f33ec2336bd31b5e02fa3021e6556c8",
+  "simulator_revision": "3cae9e340b2a9c8e00f2302ed1af8f9e9ab7f7c7",
+  "preplay_revision": "9ed4ab2ad5a4ee11cbf6ea4ae3beda4a3e47ca48",
+  "dataset_revision": "cd14112f9adcca4af9fe2e5caf6893c565f4214d",
+  "suite": "ogbcube_2b_ood_invisible_3d_wall",
+  "suite_sha256": "becf7a641ca1a5ed9bf898f95cc95af231c9505b6605903c3545fc369b2b3c16",
+  "wrapper_sha256": "fd925f2a2de7305e26dec49f2cc12c47d68a372f4d3e309d452c2697b57744f1",
+  "reset_seed": 116735,
+  "primary_budget": 100,
+  "episode_limit": 140,
+  "commands_sha256": "72c791129e27a54d0a627aed67701a1dde898e61dd9ca8a779076cc7b09a34ea",
+  "episodes_sha256": "659c5cdfe004461665bce8d1cfad1eca9065774f2a6e90df675df5e4f32e7b52",
+  "measurements_sha256": "55494c90f31e17779c6b3974fd20b945085dc9eb1822ac1b3dbeb177b406f6da",
+  "process_peak_bytes": 1591070720,
+  "process_cpu_s": 103.578125
+}

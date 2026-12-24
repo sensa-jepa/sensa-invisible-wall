@@ -1,0 +1,10 @@
+/.venv/
+/H-JEPA/
+/inputs/
+/trial*/
+/results*/
+__pycache__/
+*.pyc
+*.log
+.env
+*.bin

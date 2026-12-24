@@ -1,0 +1,36 @@
+name: Invisible wall replay
+run-name: SenSa · 50 recorded cube transfers
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: cube-replay
+  cancel-in-progress: false
+jobs:
+  replay:
+    if: github.ref == 'refs/heads/main' && github.repository == 'sensa-jepa/sensa-invisible-wall'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    env:
+      MUJOCO_GL: osmesa
+      PYOPENGL_PLATFORM: osmesa
+      LIBGL_ALWAYS_SOFTWARE: "1"
+      OMP_NUM_THREADS: "1"
+      OPENBLAS_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with:
+          python-version: "3.13"
+      - name: Install the pinned simulator and verify all task inputs
+        run: |
+          sudo apt-get -qq update
+          sudo apt-get install -y --no-install-recommends libosmesa6 libgl1 libgl1-mesa-dri libegl1 libegl-mesa0
+          bash verification/setup.sh
+      - name: Verify the command archive and score all 50 episodes
+        env:
+          WALL_ACTIONS: ${{ secrets.WALL_ACTIONS }}
+        run: python -I -B verification/replay.py
